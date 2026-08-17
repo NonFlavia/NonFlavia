@@ -24,7 +24,7 @@ I am attending the **Common Core at [42 Firenze](https://42firenze.it/programma/
 
 At the moment, I work with:
 
-`C` · `Python` · `Linux` · `Git` · `SQL / PostgreSQL` · `Tkinter`
+`C` · `Python` · `Linux` · `Git` · `SQL (as a self-taught learner)` · `Tkinter (as a self-taught learner)`
 
 Coming from C still affects the way I look at Python. Sometimes this means I try to make a simple thing much longer than Python intended. I am working on it, ahah.
 
