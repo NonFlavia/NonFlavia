@@ -39,8 +39,7 @@ times. The third one worked — in Italian we say *chi la dura la vince*.
 42 runs on peer-to-peer code reviews, so I am used to reading other
 people's code and having mine read. I care more about readable code than
 clever-looking code, and I am learning that "it works" and "it is good
-code" are two different sentences. I use AI tools to learn faster, but
-if I cannot explain why the code works, it is not really mine yet.
+code" are two different sentences. I use AI tools to learn faster.
  
 I am especially drawn to data and scientific computing: physics,
 astronomy, weather and climate are the fields where I would most like to
