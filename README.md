@@ -5,7 +5,8 @@ Yes, despite the username. At 42 my Intra login is `flavides`, but
 
 **Junior developer looking for a first role**
 
-Python · C · Linux · Git —> based in Florence, Italy.
+Python · C · Linux · Git  —> based in Florence, Italy.
+Currently learning: SQL
 
 ## What I am building
 
