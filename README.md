@@ -3,7 +3,7 @@
 Yes, despite the username. At 42 my Intra login is `flavides`, but
 `NonFlavia` made me laugh more.
 
-**Junior developer looking for a first role, internship or traineeship.**
+**Junior developer looking for a first role**
 Python · C · Linux · Git —> based in Florence, Italy.
 
 ## What I am building
